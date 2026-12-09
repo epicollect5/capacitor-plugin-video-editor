@@ -1,0 +1,14 @@
+android/build.gradle
+  h_2231ff2aa93473 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fe6ee160aebfe7cc37d181782b55d5c6dad50373",
+  "prompts": {},
+  "humans": {
+    "h_2231ff2aa93473": {
+      "author": "Mirko <mirko.menegazzo@gmail.com>"
+    }
+  }
+}
